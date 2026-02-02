@@ -30,19 +30,7 @@ Clean evidence formatting (no hallucinated context)
 
 ## Architecture
 
-User Prompt
-│
-▼
-SOC Copilot Agent (FastAPI)
-│
-├── MCP Tool: Alerts Server
-│
-├── MCP Tool: Logs Server
-│
-└── MCP Tool: Cases Server
-│
-▼
-LLM Response (Ollama)
+User Prompt -> SOC Copilot Agent (FastAPI)-> MCP Tool: Alerts Server -> MCP Tool: Logs Server -> MCP Tool: Cases Server -> LLM Response (Ollama)
 
 
 ---
